@@ -20,8 +20,8 @@ const Checkout: NextPage = () => {
     handleSubmit,
     formState: { isSubmitSuccessful, errors },
   } = useForm<FormValues>();
-  const onSubmit: SubmitHandler<FormValues> = (data: FormValues) => {
-    console.log(data);
+  const onSubmit: SubmitHandler<FormValues> = () => {
+    // Demo only: nothing is sent. A successful submit shows the confirmation.
   };
 
   useEffect(() => {

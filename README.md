@@ -1,46 +1,37 @@
-# Audiophile E-commerce Website
+# Audiophile
 
-Audiophile is an e-commerce website for purchasing high-quality audio equipment.
+A responsive storefront for headphones, speakers and earphones, built with Next.js and TypeScript.
 
-## Demo
-
-You can view the live website [here](https://audiophile-xi.vercel.app).
-
-Technologies Used
-
-The website is built using the following technologies:
-
-- ReactJS
-- Redux
-- AWS S3
-- AWS Lambda
-- AWS DynamoDB
-- Stripe API
-
+**Live demo:** https://audiophile-xi.vercel.app
 
 ## Features
 
-Browse Products: Users can view a list of products, and click on individual products to view more details.
-Search: Users can search for products by name or category.
-User Authentication: Users can create an account, login, and save their shipping and billing information.
-Cart: Users can add products to their cart, adjust quantities, and proceed to checkout.
-Order Confirmation: Users receive an order confirmation email after completing a purchase.
-Installation
+- Browse products by category and open a detail page for each one
+- Product recommendations
+- Cart saved in the browser, so it survives a refresh
+- Checkout form with validation, order totals and a confirmation screen
 
-To run the website locally, follow these steps:
+This is a front-end demo: checkout doesn't take payments or send orders anywhere.
+
+## Built with
+
+- Next.js, React and TypeScript
+- SCSS
+- React Hook Form
+- Framer Motion
+- Firebase Authentication (auth context is set up; there are no sign-in screens yet)
+
+## Run locally
+
+```bash
+git clone https://github.com/ayreese/audiophile.git
+cd audiophile
+npm install
+npm run dev
 ```
-Clone the repository
-Install dependencies by running npm install in the project directory
-Start the server by running npm run server in the project directory
-Start the client by running npm run client in a new terminal window
-Open http://localhost:3000 in a web browser to view the website
-```
-Note: You will need to set up a Stripe account and obtain API keys to enable the checkout functionality.
 
-### Contributing
+Then open http://localhost:3000.
 
-If you would like to contribute to the development of this website, feel free to fork the repository and submit a pull request with your changes.
+## License
 
-### License
-
-This project is licensed under the MIT License.
+MIT
